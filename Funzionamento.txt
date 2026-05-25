@@ -1,0 +1,6 @@
+devi avviare il container docker con utenete e password corretti col seguente comando:docker run -d --name rabbitmq -p 5672:5672 -p 15672:15672 -e RABBITMQ_DEFAULT_USER=admin -e RABBITMQ_DEFAULT_PASS=admin123 rabbitmq:3-management
+da cmd.
+con questo commdno viene scaricato tutto cio' che serve. non è necessario installare il broker sul computer in locale.
+il broker funziona in da container docker. ovviamente bisogna aver installato docker.
+
+devi avviare entrambe le app producer e consumer.

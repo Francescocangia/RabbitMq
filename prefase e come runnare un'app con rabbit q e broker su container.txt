@@ -1,0 +1,6 @@
+prima di implemnetare con codice bisogna installare il broker. lo puoi fare sia installandolo su macchina oppure via docker (scelta migliore). si crea un docker file e poi nel codice in application proerties si usa una stringa di connessione per collegare il broker all'app
+2. bisogna creare permessi e utenti. se lavora tutto in locale si usa guest di default senza impostare niente. Ma se si usa il docker file non lavora piu' n localhost quindi bisogna impostare i permessi e utenti. si crea un utente. 2possibilità:
+1. si crea l'utente nel docker compose. 2. si crea l'utente da riga di comando quando scrivimo docker run per avviare il containre NOTA IMPORTANTE (sul codice bisogna cmq su application properties specificare username e password ma la creazione effettiva viene fatta con il comando run
+
+
+COME RUNNARE L'APP SCRITTA: --> quando si esegue il container con il comando run bisogna specificare utente e passwrod che devono corrispondere a quelli scritti su application properties nel codice !!!!
